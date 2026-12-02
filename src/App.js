@@ -11,6 +11,8 @@ import Podcast from './pages/Podcast';
 import Ambassadors from './pages/Ambassadors';
 import Gallery from './pages/Gallery';
 import ProjectPage from './pages/ProjectPage';
+import Upcoming from './pages/Upcoming';
+import UpcomingProject from './pages/UpcomingProject';
 import './App.css';
 import './styles/main.css';
 import './styles/animations.css';
@@ -27,6 +29,8 @@ function PublicSite() {
           <Route path="/" element={<Home />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/:slug" element={<ProjectPage />} />
+          <Route path="/upcoming" element={<Upcoming />} />
+          <Route path="/upcoming/:slug" element={<UpcomingProject />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/podcast" element={<Podcast />} />

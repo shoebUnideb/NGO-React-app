@@ -126,6 +126,16 @@ const topics = [
     impact: 'The actual episodes/photos shown are pulled automatically — the first 3 items from the Podcasts page and the first 3 from the Gallery page respectively. To change what appears, edit content on the Podcasts or Gallery admin pages, not here.',
   },
   {
+    id: 'home-upcoming-preview',
+    section: 'home',
+    title: 'Upcoming Projects Preview section',
+    keywords: ['upcoming preview', 'upcoming', 'events', 'view all'],
+    steps: [
+      'Here you only set the section title and the "view more" button text/link.',
+    ],
+    impact: 'The projects shown are pulled automatically — the first 3 from the Upcoming Projects admin page. If there are no upcoming projects, the whole section is hidden from the homepage.',
+  },
+  {
     id: 'home-testimonials',
     section: 'home',
     title: 'Editing Testimonials',
@@ -235,6 +245,76 @@ const topics = [
       'To create or edit one, go to the Projects section and open the matching project\'s popup.',
     ],
     impact: 'Each card shows the page\'s hero image, its URL (/projects/<slug>), how many content blocks it has, and which project (if any) currently links to it.',
+  },
+
+  // ---------- Upcoming Projects ----------
+  {
+    id: 'upcoming-add',
+    section: 'upcoming',
+    title: 'Adding or editing an Upcoming Project',
+    keywords: ['upcoming', 'event', 'add upcoming', 'new event', 'date', 'location', 'venue'],
+    steps: [
+      'Click "+ Add" or click an existing card to open its popup.',
+      'Set the Title and a Cover Image (used on the card and at the top of the project\'s page).',
+      'Pick a Start Date, plus an End Date if it runs over several days. Leave both empty if the dates aren\'t fixed yet.',
+      'Fill in Location, the optional Venue, and the Description (leave a blank line between paragraphs).',
+    ],
+    impact: 'Each upcoming project appears as a card on the public Upcoming page (in the order listed here) and gets its own page at /upcoming/<id>. The first 3 also appear in the Home page\'s Upcoming Projects section.',
+  },
+  {
+    id: 'upcoming-updates',
+    section: 'upcoming',
+    title: 'Posting an update about an upcoming project',
+    keywords: ['update', 'news', 'announcement', 'timeline', 'progress'],
+    steps: [
+      'Open the project\'s popup and scroll to "Updates".',
+      'Click "+ Add" — a new update appears at the top with today\'s date already filled in.',
+      'Give it a Title (e.g. "Applications are open") and some Text, then click "Save & Publish".',
+    ],
+    impact: 'Updates show as a timeline under "Latest Updates" on the project\'s own page, in the order listed (newest at the top). Use them for news like "Venue confirmed" without rewriting the main description.',
+  },
+  {
+    id: 'upcoming-apply',
+    section: 'upcoming',
+    title: 'Adding an Apply / Register button',
+    keywords: ['apply', 'register', 'registration', 'sign up', 'button', 'form', 'link'],
+    steps: [
+      'In the project\'s popup, fill in both "Apply/Register Button Text" (e.g. "Apply now") and "Apply/Register Link" (a Google Form URL, a website, or mailto:someone@example.org).',
+    ],
+    impact: 'The button appears in the Event Details box on the project\'s page. If either field is empty, no button is shown.',
+  },
+  {
+    id: 'upcoming-images',
+    section: 'upcoming',
+    title: 'Adding more photos to an upcoming project',
+    keywords: ['images', 'photos', 'gallery', 'pictures', 'more images'],
+    steps: [
+      'In the project\'s popup, go to "More Images" and click "+ Add".',
+      'Open the new row and click "Upload new image".',
+    ],
+    impact: 'These show as a clickable photo gallery at the bottom of the project\'s page. The Cover Image is separate and doesn\'t need to be added here again.',
+  },
+  {
+    id: 'upcoming-finished',
+    section: 'upcoming',
+    title: 'What happens when the project\'s date has passed?',
+    keywords: ['past', 'finished', 'over', 'ended', 'remove', 'delete', 'date passed'],
+    steps: [
+      'Nothing happens automatically — the project stays on the Upcoming page until you remove it.',
+      'In this panel its card is labelled "(date passed)" as a reminder.',
+      'When you\'re ready, delete it with the × on its card. If you want to keep a record, add it to the Projects section first.',
+    ],
+    impact: 'Deleting it removes the card, its page and its Home page preview once you click "Save & Publish". Uploaded images stay in the repository, so you can reuse their paths in a Project.',
+  },
+  {
+    id: 'upcoming-header',
+    section: 'upcoming',
+    title: 'Changing the Upcoming page title or the "nothing planned" message',
+    keywords: ['title', 'subtitle', 'header', 'empty', 'no upcoming', 'message'],
+    steps: [
+      'Edit the "Page Header" box at the top of this page.',
+    ],
+    impact: 'The Title and Subtitle show at the top of the public Upcoming page. The empty-state message only shows when the list has no projects; the Home page section is hidden entirely in that case.',
   },
 
   // ---------- Ambassadors ----------

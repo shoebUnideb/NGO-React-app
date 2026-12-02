@@ -29,6 +29,11 @@
     "ctaText": "Learn More About Us",
     "ctaLink": "/about"
   },
+  "upcomingPreview": {
+    "title": "Upcoming Projects",
+    "viewMoreText": "View All",
+    "viewMoreLink": "/upcoming"
+  },
   "podcastPreview": {
     "title": "Latest Podcasts",
     "viewMoreText": "View More",

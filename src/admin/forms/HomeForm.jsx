@@ -15,10 +15,15 @@ const HomeForm = () => {
   const set = (path, value) => setData((prev) => {
     const next = structuredClone(prev);
     let obj = next;
-    for (let i = 0; i < path.length - 1; i++) obj = obj[path[i]];
+    for (let i = 0; i < path.length - 1; i++) {
+      if (obj[path[i]] == null) obj[path[i]] = {};
+      obj = obj[path[i]];
+    }
     obj[path[path.length - 1]] = value;
     return next;
   });
+
+  const upcomingPreview = data.upcomingPreview || {};
 
   return (
     <FormShell title="Home Page" loading={loading} saving={saving} error={error} success={success} onSave={save}>
@@ -71,6 +76,14 @@ const HomeForm = () => {
         />
         <TextField label="Button Text" value={data.aboutPreview.ctaText} onChange={(v) => set(['aboutPreview', 'ctaText'], v)} />
         <TextField label="Button Link" value={data.aboutPreview.ctaLink} onChange={(v) => set(['aboutPreview', 'ctaLink'], v)} />
+      </section>
+
+      <section className="admin-section">
+        <h2>Upcoming Projects Preview Section</h2>
+        <TextField label="Title" value={upcomingPreview.title} onChange={(v) => set(['upcomingPreview', 'title'], v)} />
+        <TextField label="'View More' Text" value={upcomingPreview.viewMoreText} onChange={(v) => set(['upcomingPreview', 'viewMoreText'], v)} />
+        <TextField label="'View More' Link" value={upcomingPreview.viewMoreLink} onChange={(v) => set(['upcomingPreview', 'viewMoreLink'], v)} />
+        <p className="admin-hint">Shows the first 3 projects from Upcoming Projects automatically. The whole section is hidden while there are none.</p>
       </section>
 
       <section className="admin-section">

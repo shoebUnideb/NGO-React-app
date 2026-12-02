@@ -997,3 +997,28 @@
   font-size: 0.95rem;
   color: var(--admin-primary);
 }
+
+/* Two short fields side by side (e.g. start/end date) inside a popup editor */
+.admin-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+
+.admin-field-row-error {
+  display: block;
+  margin: -8px 0 16px;
+}
+
+.admin-hint code {
+  background: var(--admin-accent-tint);
+  padding: 1px 5px;
+  border-radius: 4px;
+  color: var(--admin-primary);
+}
+
+@media (max-width: 600px) {
+  .admin-field-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -3,14 +3,22 @@ import { Link } from 'react-router-dom';
 import AnimatedSection from '../components/AnimatedSection';
 import PodcastCard from '../components/PodcastCard';
 import GalleryCard from '../components/GalleryCard';
+import UpcomingCard from '../components/UpcomingCard';
 import home from '../data/home.json';
 import podcastsData from '../data/podcasts.json';
 import galleryData from '../data/gallery.json';
+import upcomingData from '../data/upcoming.json';
 import '../styles/main.css';
 
 const Home = () => {
   const podcastPreview = podcastsData.podcasts.slice(0, 3);
   const galleryPreview = galleryData.gallery.slice(0, 3);
+  const upcomingPreview = upcomingData.projects.slice(0, 3);
+  const upcomingSection = home.upcomingPreview || {
+    title: 'Upcoming Projects',
+    viewMoreText: 'View All',
+    viewMoreLink: '/upcoming',
+  };
 
   return (
     <div className="home-page">
@@ -100,6 +108,30 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* Upcoming Projects Preview Section (hidden when there are none) */}
+      {upcomingPreview.length > 0 && (
+        <section className="preview-section upcoming-preview">
+          <div className="container">
+            <AnimatedSection delay={0.2}>
+              <div className="preview-header">
+                <h2 className="section-title-new">{upcomingSection.title}</h2>
+                <Link to={upcomingSection.viewMoreLink} className="view-more">
+                  {upcomingSection.viewMoreText} <i className="fas fa-arrow-right"></i>
+                </Link>
+              </div>
+            </AnimatedSection>
+
+            <div className="preview-grid">
+              {upcomingPreview.map((project, index) => (
+                <AnimatedSection key={project.slug} delay={index * 0.1 + 0.3}>
+                  <UpcomingCard project={project} />
+                </AnimatedSection>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Podcast Preview Section */}
       <section className="preview-section podcast-preview">

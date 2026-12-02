@@ -8,6 +8,7 @@ import AmbassadorsForm from './forms/AmbassadorsForm';
 import PodcastsForm from './forms/PodcastsForm';
 import GalleryForm from './forms/GalleryForm';
 import ProjectPagesForm from './forms/ProjectPagesForm';
+import UpcomingForm from './forms/UpcomingForm';
 import SiteForm from './forms/SiteForm';
 import HelpAssistant from './HelpAssistant';
 
@@ -17,6 +18,7 @@ const SECTIONS = [
   { id: 'contact', label: 'Contact Page', Component: ContactForm },
   { id: 'projects', label: 'Projects', Component: ProjectsForm },
   { id: 'projectPages', label: 'Project Pages', Component: ProjectPagesForm },
+  { id: 'upcoming', label: 'Upcoming Projects', Component: UpcomingForm },
   { id: 'ambassadors', label: 'Ambassadors', Component: AmbassadorsForm },
   { id: 'podcasts', label: 'Podcasts', Component: PodcastsForm },
   { id: 'gallery', label: 'Gallery', Component: GalleryForm },
