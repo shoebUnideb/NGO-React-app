@@ -16,7 +16,7 @@ const generateSlug = (existingSlugs) => {
   return slug;
 };
 
-// Only a hint for the admin — the public site never hides a project on its own.
+// Only a hint for the admin — the public site never hides an item on its own.
 const hasPassed = (project) => {
   const last = project.endDate || project.startDate;
   return !!last && last < todayString();
@@ -24,9 +24,9 @@ const hasPassed = (project) => {
 
 const UpcomingForm = () => {
   const { data, setData, loading, saving, error, success, save } =
-    useJsonFile('src/data/upcoming.json', 'Update Upcoming Projects via admin panel');
+    useJsonFile('src/data/upcoming.json', 'Update News via admin panel');
 
-  if (loading || !data) return <FormShell title="Upcoming Projects" loading={loading} error={error} />;
+  if (loading || !data) return <FormShell title="News" loading={loading} error={error} />;
 
   const set = (key, value) => setData((prev) => ({ ...prev, [key]: value }));
 
@@ -46,20 +46,20 @@ const UpcomingForm = () => {
   });
 
   return (
-    <FormShell title="Upcoming Projects" loading={loading} saving={saving} error={error} success={success} onSave={save}>
+    <FormShell title="News" loading={loading} saving={saving} error={error} success={success} onSave={save}>
       <section className="admin-section">
         <h2>Page Header</h2>
         <TextField label="Page Title" value={data.pageTitle} onChange={(v) => set('pageTitle', v)} />
         <TextField label="Subtitle" value={data.pageSubtitle} onChange={(v) => set('pageSubtitle', v)} />
         <TextField
-          label="Message shown when there are no upcoming projects"
+          label="Message shown when there is no news"
           value={data.emptyMessage}
           onChange={(v) => set('emptyMessage', v)}
         />
       </section>
 
       <ListField
-        label="Upcoming Projects"
+        label="News Items"
         items={data.projects}
         onChange={(projects) => set('projects', projects)}
         newItem={newProject}
@@ -75,8 +75,8 @@ const UpcomingForm = () => {
           return (
             <>
               <p className="admin-hint">
-                Public page: <code>/upcoming/{item.slug}</code>
-                {hasPassed(item) && ' — this project\'s date has passed. Delete it when you no longer want it on the site.'}
+                Public page: <code>/news/{item.slug}</code>
+                {hasPassed(item) && ' — this item\'s date has passed. Delete it when you no longer want it on the site.'}
               </p>
 
               <TextField label="Title" value={item.title} onChange={(v) => update({ ...item, title: v })} />
@@ -127,7 +127,7 @@ const UpcomingForm = () => {
               ) : null}
 
               <ListField
-                label="Updates (newest first — shown as a timeline on the project's page)"
+                label="Updates (newest first — shown as a timeline on the item's page)"
                 items={item.updates}
                 onChange={(updates) => update({ ...item, updates })}
                 newItem={() => ({ date: todayString(), title: '', text: '' })}
@@ -142,7 +142,7 @@ const UpcomingForm = () => {
               />
 
               <ListField
-                label="More Images (shown as a photo gallery on the project's page)"
+                label="More Images (shown as a photo gallery on the item's page)"
                 items={item.images}
                 onChange={(images) => update({ ...item, images })}
                 newItem={() => ''}

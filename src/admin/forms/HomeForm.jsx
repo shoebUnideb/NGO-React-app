@@ -79,11 +79,11 @@ const HomeForm = () => {
       </section>
 
       <section className="admin-section">
-        <h2>Upcoming Projects Preview Section</h2>
+        <h2>News Preview Section</h2>
         <TextField label="Title" value={upcomingPreview.title} onChange={(v) => set(['upcomingPreview', 'title'], v)} />
         <TextField label="'View More' Text" value={upcomingPreview.viewMoreText} onChange={(v) => set(['upcomingPreview', 'viewMoreText'], v)} />
         <TextField label="'View More' Link" value={upcomingPreview.viewMoreLink} onChange={(v) => set(['upcomingPreview', 'viewMoreLink'], v)} />
-        <p className="admin-hint">Shows the first 3 projects from Upcoming Projects automatically. The whole section is hidden while there are none.</p>
+        <p className="admin-hint">Shows the first 3 items from News automatically. The whole section is hidden while there are none.</p>
       </section>
 
       <section className="admin-section">

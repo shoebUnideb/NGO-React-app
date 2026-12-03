@@ -6,7 +6,7 @@ import { dateBadge, formatDateRange } from '../utils/formatDate';
 import '../styles/main.css';
 
 const UpcomingCard = ({ project }) => {
-  const link = `/upcoming/${project.slug}`;
+  const link = `/news/${project.slug}`;
   const badge = dateBadge(project.startDate);
   const dates = formatDateRange(project.startDate, project.endDate);
 

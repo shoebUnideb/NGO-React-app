@@ -15,9 +15,9 @@ const Home = () => {
   const galleryPreview = galleryData.gallery.slice(0, 3);
   const upcomingPreview = upcomingData.projects.slice(0, 3);
   const upcomingSection = home.upcomingPreview || {
-    title: 'Upcoming Projects',
+    title: 'Latest News',
     viewMoreText: 'View All',
-    viewMoreLink: '/upcoming',
+    viewMoreLink: '/news',
   };
 
   return (
@@ -109,7 +109,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Upcoming Projects Preview Section (hidden when there are none) */}
+      {/* News Preview Section (hidden when there are none) */}
       {upcomingPreview.length > 0 && (
         <section className="preview-section upcoming-preview">
           <div className="container">

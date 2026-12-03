@@ -1,2 +1,4 @@
 /visegrad /projects/visegrad 301
+/upcoming /news 301
+/upcoming/* /news/:splat 301
 /* /index.html 200

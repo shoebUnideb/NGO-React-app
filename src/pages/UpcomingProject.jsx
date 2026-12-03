@@ -26,7 +26,7 @@ const UpcomingProject = () => {
   const project = upcomingData.projects.find((p) => p.slug === slug);
 
   if (!project) {
-    return <Navigate to="/upcoming" replace />;
+    return <Navigate to="/news" replace />;
   }
 
   const dates = formatDateRange(project.startDate, project.endDate);
@@ -55,11 +55,11 @@ const UpcomingProject = () => {
 
       <section className="upcoming-detail">
         <div className="container">
-          <Link to="/upcoming" className="upcoming-back"><FaArrowLeft /> All upcoming projects</Link>
+          <Link to="/news" className="upcoming-back"><FaArrowLeft /> All news</Link>
           <div className="upcoming-detail-layout">
             <AnimatedSection delay={0.1}>
               <div className="upcoming-detail-main">
-                <span className="projects-featured-badge">Upcoming</span>
+                <span className="projects-featured-badge">News</span>
                 <h1 className="upcoming-detail-title">{project.title}</h1>
                 <div className="upcoming-description">
                   <Paragraphs text={project.description} />

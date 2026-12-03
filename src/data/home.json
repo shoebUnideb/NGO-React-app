@@ -30,9 +30,9 @@
     "ctaLink": "/about"
   },
   "upcomingPreview": {
-    "title": "Upcoming Projects",
+    "title": "Latest News",
     "viewMoreText": "View All",
-    "viewMoreLink": "/upcoming"
+    "viewMoreLink": "/news"
   },
   "podcastPreview": {
     "title": "Latest Podcasts",
