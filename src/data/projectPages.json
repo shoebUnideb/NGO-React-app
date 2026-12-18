@@ -1,6 +1,23 @@
 {
   "pages": [
     {
+      "slug": "dtyk19",
+      "title": "BOOST: Your Future Skills – Erasmus+ Youth Exchange in Romania",
+      "heroImage": "/upload/images/projects/1797631585119-Screenshot-2026-12-18-230209.png",
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "BOOST: Your Future Skills – Erasmus+ Youth Exchange in Romania",
+          "body": "We took part as the Hungarian partner in BOOST: Your Future Skills, an Erasmus+ Youth Exchange held in the Vatra Dornei area of Romania from 17 to 27 September 2026. Hosted by Initiative Sociale, the project brought together young people and group leaders from the Czech Republic, Greece, Hungary, North Macedonia, Poland, Portugal, Romania and Türkiye.\n\nThe exchange focused on the skills young people need as the world of work changes. Its themes included AI literacy, critical thinking, adaptability, digital collaboration, problem solving and lifelong learning.\n\nThe programme used non-formal education methods, including workshops, simulations, discussions, intercultural activities and collaborative challenges. These activities gave participants opportunities to exchange perspectives, explore their strengths and consider how they could continue developing their skills for work and everyday life.\n\nWe thank Initiative Sociale and all project partners for the opportunity to participate in this international exchange."
+        },
+        {
+          "type": "text",
+          "heading": "BOOST: Your Future Skills – Erasmus+ ifjúsági csere Romániában",
+          "body": "Magyar partnerként vettünk részt a BOOST: Your Future Skills című Erasmus+ ifjúsági cserében, amelyet 2026. szeptember 17. és 27. között rendeztek meg a romániai Vatra Dornei térségében. Az Initiative Sociale által szervezett projektben cseh, görög, magyar, északmacedón, lengyel, portugál, román és török fiatalok, valamint csoportvezetők találkoztak.\n\nA csere középpontjában azok a készségek álltak, amelyekre a fiataloknak szükségük lehet a változó munkaerőpiacon. A témák között szerepelt a mesterséges intelligencia tudatos használata, a kritikus gondolkodás, az alkalmazkodóképesség, a digitális együttműködés, a problémamegoldás és az egész életen át tartó tanulás.\n\nA program nemformális tanulási módszerekre épült: műhelyfoglalkozások, szimulációk, beszélgetések, interkulturális tevékenységek és közös kihívások adtak teret a tapasztalatcserének. A résztvevők átgondolhatták saját erősségeiket, valamint azt, hogyan fejleszthetik tovább a munkában és a mindennapokban hasznos készségeiket.\n\nKöszönjük az Initiative Sociale szervezetnek és valamennyi projektpartnernek, hogy részt vehettünk ebben a nemzetközi ifjúsági cserében."
+        }
+      ]
+    },
+    {
       "slug": "tg8pkh",
       "title": "Social Europe: More Than Words? – Erasmus+ Youth Exchange in Greece",
       "heroImage": "/upload/images/projects/1794937837447-IMG_20260827_140857.jpg",
