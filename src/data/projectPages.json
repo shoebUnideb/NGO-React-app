@@ -1,6 +1,30 @@
 {
   "pages": [
     {
+      "slug": "hl0l2j",
+      "title": "Green_CO: building green competences for sustainable organisations",
+      "heroImage": "",
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "EN | Green_CO: building green competences for sustainable organisations",
+          "body": "Creative Youth Academy took part as the Hungarian partner in Green_CO – Green Competence Framework for Sustainable Organisations, an Erasmus+ training course held in Rēzekne, Latvia, from 23 to 29 November 2026. Organised by the European Association World-Our Home, the course brought together participants from Latvia, Lithuania, Hungary, Romania, Türkiye, Greece, Croatia and the Czech Republic.\n\nThe training explored green competences and sustainable organisational practices through interactive workshops and teamwork. Participants considered how sustainability can be reflected in the everyday work of organisations, while exchanging perspectives with peers from across Europe.\n\nActivities included creating Climate Fresks and using the Greendex app to reflect on the environmental impact of their mobility. These practical activities provided a shared starting point for discussing environmental responsibility and organisational choices.\n\nWe thank the European Association World-Our Home and everyone involved for the opportunity to learn together and exchange experiences.\n\nThe project was funded by the European Union through the Erasmus+ programme."
+        },
+        {
+          "type": "text",
+          "heading": "HU | Green_CO: zöld kompetenciák a fenntartható szervezetekért",
+          "body": "A Creative Youth Academy magyar partnerként vett részt a Green_CO – Green Competence Framework for Sustainable Organisations című Erasmus+ képzésen, amelyet 2026. november 23–29. között rendeztek meg a lettországi Rēzeknében. A European Association World-Our Home által szervezett program Lettországból, Litvániából, Magyarországról, Romániából, Törökországból, Görögországból, Horvátországból és Csehországból hozott össze résztvevőket.\n\nA képzés középpontjában a zöld kompetenciák és a fenntartható szervezeti működés álltak. Interaktív műhelyfoglalkozások és csapatmunka során a résztvevők közösen vizsgálták, hogyan jelenhet meg a fenntarthatóság a szervezetek mindennapi gyakorlatában.\n\nA program során Climate Fresk klímatablókat készítettek, és a Greendex alkalmazás segítségével átgondolták mobilitásuk környezeti hatását. Ezek a tevékenységek teret adtak a közös gondolkodásnak és a különböző országokból érkező résztvevők tapasztalatcseréjének.\n\nKöszönjük a European Association World-Our Home szervezetnek és valamennyi résztvevőnek a közös tanulás lehetőségét.\n\nA projekt az Európai Unió Erasmus+ programjának finanszírozásával valósult meg."
+        },
+        {
+          "type": "cta",
+          "heading": "Explore Green_CO",
+          "text": "Discover materials and activities shared through the project Padlet.",
+          "buttonText": "Visit the project Padlet",
+          "buttonLink": "https://padlet.com/stanislavs_babins/youth-workers-mobility-green-competence-framework-for-sustai-s025qa5adidm3r8t30lw"
+        }
+      ]
+    },
+    {
       "slug": "dtyk19",
       "title": "BOOST: Your Future Skills – Erasmus+ Youth Exchange in Romania",
       "heroImage": "/upload/images/projects/1797631585119-Screenshot-2026-12-18-230209.png",
